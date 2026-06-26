@@ -14,8 +14,8 @@ class KalyaniRowthu:
     role  = "Full Stack Developer", "Data Analyst Aspirant"
     stack = {
         "languages": ["Java", "C++", "Python", "SQL"],
-        "web"      : ["React", "Node.js", "HTML/CSS", "JavaScript"],
-        "data"     : ["Power BI", "Advanced Excel", "Pandas"]
+        "web"      : ["MongoDB", "Express.js", "React", "Node.js", "HTML/CSS", "JavaScript"],
+        "data"     : ["Power BI", "Advanced Excel", "Pandas", "Numpy"]
     }
     goal  = "building impactful, data-driven real-world projects 🚀"
 ```
