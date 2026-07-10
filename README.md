@@ -70,7 +70,7 @@ class KalyaniRowthu:
 | Project | Stack | Description |
 |---|---|---|
 | [🛒 SQL Retail Sales Analysis](https://github.com/kalyani1106/sql-retail-sales-analysis) | PostgreSQL | 120+ queries: data cleaning, joins, aggregation & window functions |
-| [🚗 Car Data Analysis](https://github.com/kalyani1106/car-data-analysis) | Python · Pandas · Matplotlib | EDA on automotive data — trends, correlations & visual insights |
+| [🚗 Car Data Analysis](https://github.com/kalyani1106/car-data-analysis) | Python · Pandas · Matplotlib | EDA on automotive data - trends, correlations & visual insights |
 | [🗑️ Garbage Monitoring System](https://github.com/kalyani1106/garbage-monitoring-system) | TypeScript | Smart bin fill-level tracker for efficient waste collection routing |
 | [🤖 Learning Intelligence AI Tool](https://github.com/kalyani1106/learning-intelligence-ai-tool) | Python · AI | AI-powered assistant to personalise student study paths |
 
